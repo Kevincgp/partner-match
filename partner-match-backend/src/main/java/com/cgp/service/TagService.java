@@ -1,0 +1,14 @@
+package com.cgp.service;
+
+import com.baomidou.mybatisplus.extension.service.IService;
+import com.cgp.model.domain.Tag;
+
+
+/**
+* @author 流年
+* @description 针对表【tag(标签)】的数据库操作Service
+* @createDate 2024-03-28 17:10:49
+*/
+public interface TagService extends IService<Tag> {
+
+}
